@@ -1,0 +1,107 @@
+[
+    {
+        "Name": "Fyodor",
+        "Surname": "Pavlov",
+        "School Number": 1,
+        "Math": 2,
+        "Physical Education": 5
+    },
+    {
+        "Name": "Maria",
+        "Surname": "Kharitonova",
+        "School Number": 1,
+        "Math": 3,
+        "Physical Education": 2
+    },
+    {
+        "Name": "Anastasia",
+        "Surname": "Firsova",
+        "School Number": 1,
+        "Math": 5,
+        "Physical Education": 3
+    },
+    {
+        "Name": "Matvey",
+        "Surname": "Sokolov",
+        "School Number": 2,
+        "Math": 2,
+        "Physical Education": 5
+    },
+    {
+        "Name": "Yekaterina",
+        "Surname": "Gordeyeva",
+        "School Number": 2,
+        "Math": 5,
+        "Physical Education": 2
+    },
+    {
+        "Name": "Margarita",
+        "Surname": "Smirnova",
+        "School Number": 2,
+        "Math": 4,
+        "Physical Education": 2
+    },
+    {
+        "Name": "Plato",
+        "Surname": "Novikov",
+        "School Number": 3,
+        "Math": 3,
+        "Physical Education": 4
+    },
+    {
+        "Name": "Zlata",
+        "Surname": "Sitnikova",
+        "School Number": 3,
+        "Math": 2,
+        "Physical Education": 2
+    },
+    {
+        "Name": "Eva",
+        "Surname": "Rodina",
+        "School Number": 3,
+        "Math": 2,
+        "Physical Education": 5
+    },
+    {
+        "Name": "Polina",
+        "Surname": "Golovina",
+        "School Number": 4,
+        "Math": 4,
+        "Physical Education": 2
+    },
+    {
+        "Name": "Nika",
+        "Surname": "Yakovleva",
+        "School Number": 4,
+        "Math": 5,
+        "Physical Education": 3
+    },
+    {
+        "Name": "Daniel",
+        "Surname": "Abramov",
+        "School Number": 4,
+        "Math": 4,
+        "Physical Education": 3
+    },
+    {
+        "Name": "Ilya",
+        "Surname": "Petrov",
+        "School Number": 5,
+        "Math": 4,
+        "Physical Education": 5
+    },
+    {
+        "Name": "Daniil",
+        "Surname": "Demin",
+        "School Number": 5,
+        "Math": 5,
+        "Physical Education": 5
+    },
+    {
+        "Name": "Kirill",
+        "Surname": "Morozov",
+        "School Number": 5,
+        "Math": 3,
+        "Physical Education": 2
+    }
+]
